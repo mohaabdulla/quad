@@ -3,5 +3,5 @@ package main
 import "piscine"
 
 func main() {
-	piscine.QuadC(5, 5)
+	piscine.QuadD(5, 3)
 }
