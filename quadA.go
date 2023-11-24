@@ -16,12 +16,12 @@ func QuadA(x, y int) {
 				} else if a == 1 && (b != 1 || b != x) { // if a == 1 but b doesn not equal to x or 1
 					z01.PrintRune('-') // print -
 				} else if a == y && (b != 1 || b != x) { // if a == y but b doesn not equal to x or 1
-					z01.PrintRune('-') // print -
+					z01.PrintRune('-') 
 				} else {
-					z01.PrintRune(' ') // print nothing
+					z01.PrintRune(' ')
 				}
 			}
-			z01.PrintRune('\n') // new line
+			z01.PrintRune('\n')
 		}
 	}
 }
