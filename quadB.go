@@ -3,8 +3,7 @@ package piscine
 import "github.com/01-edu/z01"
 
 func QuadB(x, y int) {
-	if x <= 0 || y <= 0 {
-
+	if x < 0 && y < 0 {
 	} else {
 		for a := 1; a <= y; a++ {
 			for b := 1; b <= x; b++ {
